@@ -7,9 +7,9 @@ This is a single or 2 player game. You can either play with a friend or against 
 I wanted this to push my knowledge of what I've learned duing my class. This program uses JavaFX.
 
 ## How to Run
-Explain what files are needed to run and which file to run. It is also helpful to include a screenshot of the program running. Make sure image is in your repository.
 You just need the Connect4.java file to run this. It will give you the option to pick who you play against which is either player or bot.
-[Image Caption](image.png)
+
+<img width="349" height="349" alt="Board screenshot" src="https://github.com/user-attachments/assets/e44f75fe-6019-4188-a223-b90a8d208632" />
 
 ## Code Example
 This part of my code will show how the bot will decide it's move.
@@ -37,9 +37,5 @@ private void makeBotMove(){
 }
 ```
 
-## Tests
-Describe and show how to run the tests with code examples. State that you are using JUnit4 to test.
-
 ## Contributors
-Let people know how they can dive into the project, include important links to things like issue trackers, irc, twitter accounts if applicable.
-Also list any one who has already contributed to the project.
+I am the only one to work on this project.
