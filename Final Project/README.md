@@ -1,4 +1,4 @@
-# Project Title
+# Connect 4
 
 ## Synopsis
 This is a single or 2 player game. You can either play with a friend or against a bot.
